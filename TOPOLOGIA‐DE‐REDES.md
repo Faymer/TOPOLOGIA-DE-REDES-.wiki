@@ -28,7 +28,7 @@
 * **Ele ajudou os alunos a compreender os conceitos aprendidos em sala de aula de forma mais profunda.**
 * **Ele despertou o interesse dos alunos por redes de computadores.**
 
-**Recomenda-se que projetos de simulação de rede sejam realizados em outras disciplinas de redes de computadores, pois eles são uma excelente forma de complementar o aprendizado teórico.**
+
 
 ## Endereços IP e máscaras de sub-rede
 
@@ -49,6 +49,8 @@ Após a configuração da rede, serão realizados testes de conectividade para v
 ### Ping
 
 O comando ping será utilizado para verificar se os computadores na rede podem se comunicar entre si.
+![image](https://github.com/Faymer/TOPOLOGIA-DE-REDES-/assets/101368954/6e32cde8-3924-4730-a94d-987e21d99a9d)
+
 
 
 Respostas às perguntas:
