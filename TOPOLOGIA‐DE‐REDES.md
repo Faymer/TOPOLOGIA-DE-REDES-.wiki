@@ -183,3 +183,46 @@ Tome nota:
 O padrão dos dispositivos atuais é Gigabit, porém iremos trabalhar com o padrão fornecido pela Cisco, mas isso acontecerá somente na simulação. Pois para uma comunicação mais veloz deve se usar Gigabit.
 
 ## Configuração dos Dispositivos
+
+
+
+## wireless
+![image](https://github.com/Faymer/TOPOLOGIA-DE-REDES-/assets/101368954/fabba74d-a306-4f3a-9220-03d783f4c5a7)
+
+A fim de interligar as duas redes, foi utilizado o gateway. Seguindo a configuração a seguir: Porta de entrada classe A do prédio 2:
+
+![image](https://github.com/Faymer/TOPOLOGIA-DE-REDES-/assets/101368954/1f182421-6efa-4834-84b8-f665da6cc675)
+
+Rede entre os gateways, gateway prédio 2:
+
+![image](https://github.com/Faymer/TOPOLOGIA-DE-REDES-/assets/101368954/7edb0034-fd63-4f29-bc51-07c4c93b1867)
+
+Tabela Rip do Gateway do prédio 2:
+
+![image](https://github.com/Faymer/TOPOLOGIA-DE-REDES-/assets/101368954/a5bfdd64-ea81-4508-9968-4bf16a3a7e59)
+
+Porta de entrada classe A prédio 1:
+
+![image](https://github.com/Faymer/TOPOLOGIA-DE-REDES-/assets/101368954/af4dc185-6c32-42ed-892d-5de53cba175a)
+
+Portal classe B prédio 1:
+
+![image](https://github.com/Faymer/TOPOLOGIA-DE-REDES-/assets/101368954/610f0f62-db2f-4584-b00b-0b6c521c430b)
+
+Portal classe c prédio 1:
+
+![image](https://github.com/Faymer/TOPOLOGIA-DE-REDES-/assets/101368954/27f1470a-6ba0-4b34-b016-01244168fce2)
+
+Rede entre os gateways, gateway prédio 1:
+
+![image](https://github.com/Faymer/TOPOLOGIA-DE-REDES-/assets/101368954/1267e56c-8d5d-4d17-a335-88e023efb0fb)
+
+Tabela RIP gateway prédio 1:
+
+![image](https://github.com/Faymer/TOPOLOGIA-DE-REDES-/assets/101368954/6eeb2742-7877-46b6-a8a9-81f4f421d1d7)
+
+## Testes e Validação
+Assim como na primeira parte deste projeto o comando ping foi utilizado para testar a comunicação entre os computadores assim como o modo de simulação do próprio Packet Tracer. Foi utilizado o laptop 130.50.0.101 do prédio 2 para testar a conexão com as máquinas do prédio de diferentes redes e com uma máquina do prédio 2. Os resultados desses testes são mostrados abaixo:
+
+
+
