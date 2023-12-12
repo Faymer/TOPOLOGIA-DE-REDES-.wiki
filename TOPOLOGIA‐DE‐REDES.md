@@ -1,6 +1,6 @@
-# TOPOLOGIA-DE-REDES
+# Introdução
 
-## Introdução
+## 
 
 Este projeto de redes de computadores visa a criação de uma rede de computadores simulada utilizando a ferramenta Cisco Packet Tracer. A rede será composta por três redes, cada uma com uma classe de endereço IP diferente: classe A, classe B e classe C. Cada rede será configurada com um número de computadores, portas de entrada e saída, e outros dispositivos de rede, como roteadores e switches.
 
