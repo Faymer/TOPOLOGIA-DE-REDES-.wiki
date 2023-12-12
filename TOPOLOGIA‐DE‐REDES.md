@@ -2,7 +2,33 @@
 
 ## 
 
-Este projeto de redes de computadores visa a criação de uma rede de computadores simulada utilizando a ferramenta Cisco Packet Tracer. A rede será composta por três redes, cada uma com uma classe de endereço IP diferente: classe A, classe B e classe C. Cada rede será configurada com um número de computadores, portas de entrada e saída, e outros dispositivos de rede, como roteadores e switches.
+
+
+**Neste documento, registro o projeto de simulação de rede realizado no âmbito da disciplina de Redes de Computadores I, do curso de Ciência da Computação do Instituto Federal do Maranhão. Sob a orientação do professor Paulo Henrique, o objetivo principal foi proporcionar aos alunos uma experiência prática na configuração e administração de uma rede de computadores. Para isso, foi escolhida a ferramenta Cisco Packet Tracer, que possibilitou a aplicação dos conceitos aprendidos em sala de aula.**
+
+**A rede simulada foi composta por três redes, cada uma com uma classe de endereço IP diferente: classe A, classe B e classe C. Cada rede foi configurada com um número de computadores, portas de entrada e saída, e outros dispositivos de rede, como roteadores e switches.**
+
+**Para realizar a configuração da rede, os alunos seguiram as instruções do professor Paulo Henrique. Os principais conceitos abordados foram:**
+
+* **Endereços IP e máscaras de sub-rede:** os alunos aprenderam a atribuir endereços IP e máscaras de sub-rede aos dispositivos de rede, de acordo com as classes de endereço IP.
+* **Configurações de interface:** os alunos aprenderam a configurar as interfaces de rede dos dispositivos, incluindo o modo de operação, o protocolo de encapsulamento e a velocidade.
+* **Encaminhamento:** os alunos aprenderam a configurar o encaminhamento de pacotes de dados entre as redes, utilizando roteadores.
+
+**Após a configuração da rede, os alunos realizaram testes de conectividade para verificar se a rede estava funcionando corretamente. Os testes incluíram ping, traceroute e telnet.**
+
+**O projeto de simulação de rede foi um sucesso, pois permitiu aos alunos aplicar os conceitos aprendidos em sala de aula de forma prática. Os alunos demonstraram domínio dos conceitos abordados, e puderam vivenciar a experiência de configurar e administrar uma rede de computadores.**
+
+**
+![image](https://github.com/Faymer/TOPOLOGIA-DE-REDES-/assets/101368954/30b6a553-d8cc-4e33-b14b-2ba7d1e1197f)
+**
+
+**Algumas das principais contribuições do projeto foram:**
+
+* **Ele proporcionou aos alunos uma experiência prática na configuração e administração de redes de computadores.**
+* **Ele ajudou os alunos a compreender os conceitos aprendidos em sala de aula de forma mais profunda.**
+* **Ele despertou o interesse dos alunos por redes de computadores.**
+
+**Recomenda-se que projetos de simulação de rede sejam realizados em outras disciplinas de redes de computadores, pois eles são uma excelente forma de complementar o aprendizado teórico.**
 
 ## Endereços IP e máscaras de sub-rede
 
